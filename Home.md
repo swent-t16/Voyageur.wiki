@@ -18,5 +18,6 @@
 
 **Branch naming conventions** - feature/feature-name, bugfix, refactor
 
-Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
+**Other**
+* Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
 
