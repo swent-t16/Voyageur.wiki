@@ -1,0 +1,22 @@
+02.10.2024: First meeting - Decisions
+
+**Collaboration**
+* join the discord server
+* weekly online Stand-Up meetings on Monday and Wednesday in the evenings (exact time TBD in that day depending on everyone's schedule) 
+* creation of the WhatsApp group of the team
+* SM and PO will be changed in a circular order in each sprint
+
+**Code review process** - everyone will assign one teammate to review with the following priorities
+1. Assign the person with the most context on that portion of the code
+2. Otherwise, we will respect a circular order, i.e. every time A assigns B, B assigns C ... H assigns A
+3. Complex mergers or potential conflicts will be discussed at the Stand-Ups
+
+**1st Sprint**
+* PO - Ioana
+* SM - Mircea
+* The tasks have been decided at the meeting and written in the Scrum Board
+
+**Branch naming conventions** - feature/feature-name, bugfix, refactor
+
+Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
+
