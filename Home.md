@@ -12,8 +12,8 @@
 3. Complex mergers or potential conflicts will be discussed at the Stand-Ups
 
 **1st Sprint**
-* PO - Ioana
-* SM - Mircea
+* PO - Ioana Jianu
+* SM - Mircea Gavrizi
 * The tasks have been decided at the meeting and written in the Scrum Board
 
 **Branch naming conventions** - feature/feature-name, bugfix, refactor
