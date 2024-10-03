@@ -1,4 +1,4 @@
-02.10.2024: First meeting - Decisions
+# 02.10.2024: First meeting - Decisions
 
 **Collaboration**
 * join the discord server
