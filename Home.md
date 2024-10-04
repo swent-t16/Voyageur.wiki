@@ -21,3 +21,5 @@
 **Other**
 * Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
 
+**Figma**
+* Wireframe drafts; [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Untitled?node-id=0-1&t=YDWa9ESpm9XSREbE-1)
