@@ -9,14 +9,14 @@
 **Code review process** - everyone will assign one teammate to review with the following priorities
 1. Assign the person with the most context on that portion of the code
 2. Otherwise, we will respect a circular order, i.e. every time A assigns B, B assigns C ... H assigns A
-3. Complex mergers or potential conflicts will be discussed at the Stand-Ups
+3. Complex mergers or potential conflicts will be discussed during dedicated small meetings/
 
 **1st Sprint**
 * PO - Ioana Jianu
 * SM - Mircea Gavrizi
-* The tasks have been decided at the meeting and written in the Scrum Board
+* Some tasks have been decided at the meeting and written in the Scrum Board
 
-**Branch naming conventions** - feature/feature-name, bugfix, refactor
+**Branch naming conventions** - feature/feature-name, bugfix/bug-description, refactor/refactor-description
 
 **Other**
 * Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
