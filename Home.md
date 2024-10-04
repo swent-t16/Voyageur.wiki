@@ -9,7 +9,7 @@
 **Code review process** - everyone will assign one teammate to review with the following priorities
 1. Assign the person with the most context on that portion of the code
 2. Otherwise, we will respect a circular order, i.e. every time A assigns B, B assigns C ... H assigns A
-3. Complex mergers or potential conflicts will be discussed during dedicated small meetings/
+3. Complex mergers or potential conflicts will be discussed during dedicated small meetings
 
 **1st Sprint**
 * PO - Ioana Jianu
