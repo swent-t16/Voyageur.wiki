@@ -12,14 +12,14 @@
 3. Complex mergers or potential conflicts will be discussed during dedicated small meetings
 
 **1st Sprint**
-* PO - Ioana Jianu
-* SM - Mircea Gavrizi
+* PO - `Ioana Jianu`
+* SM - `Mircea Gavrizi`
 * Some tasks have been decided at the meeting and written in the Scrum Board
 
-**Branch naming conventions** - feature/feature-name, bugfix/bug-description, refactor/refactor-description
+**Branch naming conventions** - `feat/feature-name`, `fix/bug-description`, `refactor/refactor-description`
 
 **Other**
 * Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
 
 **Figma**
-* Wireframe drafts; [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Untitled?node-id=0-1&t=YDWa9ESpm9XSREbE-1)
+* Wireframe drafts [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Untitled?node-id=0-1&t=YDWa9ESpm9XSREbE-1)
