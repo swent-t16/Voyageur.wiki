@@ -11,11 +11,6 @@
 2. Otherwise, we will respect a circular order, i.e. every time A assigns B, B assigns C ... H assigns A
 3. Complex mergers or potential conflicts will be discussed during dedicated small meetings
 
-**1st Sprint**
-* PO - `Ioana Jianu`
-* SM - `Mircea Gavrizi`
-* Some tasks have been decided at the meeting and written in the Scrum Board
-
 **Branch naming conventions** - `feat/feature-name`, `fix/bug-description`, `refactor/refactor-description`
 
 **Other**
@@ -23,3 +18,8 @@
 
 **Figma**
 * Wireframe drafts [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Untitled?node-id=0-1&t=YDWa9ESpm9XSREbE-1)
+
+**1st Sprint**
+* PO - `Ioana Jianu`
+* SM - `Mircea Gavrizi`
+* Stand-Up 08.10.2024: https://docs.google.com/spreadsheets/d/1-rTr6nv1VBnfg1AKqziB99glfKYahffs00v1NShaxbs/edit?usp=sharing
