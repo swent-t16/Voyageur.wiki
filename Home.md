@@ -19,11 +19,11 @@
 **Figma**
 * Wireframe drafts [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Untitled?node-id=0-1&t=YDWa9ESpm9XSREbE-1)
 
-**Links for meetings and retrospectives **
+**Links for meetings and team retrospectives**
 * Link to Stand-up meeting sheet: https://docs.google.com/spreadsheets/d/1Z_1zkbmxl5ORhbqyKV48oZZLaYofHcVD0Jq6DxlAu30/edit?usp=sharing
 * Link to Team Retrospectives sheet: https://docs.google.com/spreadsheets/d/1t7chCCHs88_c2HT3fEIbrnh-LVP8rRUc6GZB9ZF4_bY/edit?usp=sharing
-* Link to Individual Retrospectives:
-** Andrei Pana: https://docs.google.com/spreadsheets/d/1rlpm1wF5ValT1jtyoXD3irvR9wqfHt9d/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true
+**Links to Individual Retrospectives**
+* Andrei Pana: https://docs.google.com/spreadsheets/d/1rlpm1wF5ValT1jtyoXD3irvR9wqfHt9d/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true
 
 **1st Sprint**
 * PO - `Ioana Jianu`
