@@ -47,3 +47,9 @@
 # Architecture Diagram
 <img width="1214" alt="Screenshot 2024-10-17 at 17 24 53" src="https://github.com/user-attachments/assets/726cbcb8-63ce-48bb-b14f-0cff945f5974">
 
+Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/resources/architecture_diagram.png) folder in our project
+
+# APK
+
+The apk for the M1 release can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/AppRelease-2024-10-17_20-27-37)
+
