@@ -30,7 +30,7 @@
 * Bogdan Cirje:
 * Mircea Gavrizi: 
 * Andreea Ghinescu: [link](https://docs.google.com/spreadsheets/d/12cd7pyhXmLesUoI-LBA8eXu3dDoXhTOy/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
-* Mihai Indreias: 
+* Mihai Indreias: [link](https://docs.google.com/spreadsheets/d/1BqRZxUeSD_1K4AYQ3g6_8T4pQoZIGFij/edit?gid=1762136904#gid=1762136904)
 * Ioana Jianu: 
 * Eleonora Kazda:
 * Andrei Pana: [link](https://docs.google.com/spreadsheets/d/1rlpm1wF5ValT1jtyoXD3irvR9wqfHt9d/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
