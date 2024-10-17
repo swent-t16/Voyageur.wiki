@@ -40,3 +40,6 @@
 **2nd Sprint**
 * PO - `Mihai Indreias`
 * SM - `Andreea Ghinescu`
+
+**Architecture Diagram**
+<img width="1208" alt="Screenshot 2024-10-17 at 17 23 43" src="https://github.com/user-attachments/assets/5ca56a58-e0d3-4784-acb5-abbc2aa5991c">
