@@ -30,7 +30,7 @@
 * Andreea Ghinescu:
 * Mihai Indreias: 
 * Ioana Jianu: 
-* Andrei Pana:[link](https://docs.google.com/spreadsheets/d/1rlpm1wF5ValT1jtyoXD3irvR9wqfHt9d/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
+* Andrei Pana: [link](https://docs.google.com/spreadsheets/d/1rlpm1wF5ValT1jtyoXD3irvR9wqfHt9d/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
 * Eleonora Kazda:
 
 **1st Sprint**
