@@ -27,7 +27,7 @@
 **Links to Individual Retrospectives**
 * Bogdan Cirje:
 * Mircea Gavrizi: 
-* Andreea Ghinescu:
+* Andreea Ghinescu: [link](https://docs.google.com/spreadsheets/d/12cd7pyhXmLesUoI-LBA8eXu3dDoXhTOy/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
 * Mihai Indreias: 
 * Ioana Jianu: 
 * Andrei Pana: [link](https://docs.google.com/spreadsheets/d/1rlpm1wF5ValT1jtyoXD3irvR9wqfHt9d/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
