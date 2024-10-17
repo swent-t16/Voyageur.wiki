@@ -24,3 +24,7 @@
 * SM - `Mircea Gavrizi`
 * Stand-Up 08.10.2024: [link](https://docs.google.com/spreadsheets/d/1-rTr6nv1VBnfg1AKqziB99glfKYahffs00v1NShaxbs/edit?usp=sharing)
 * Stand-Up 10.10.2024: [link](https://docs.google.com/spreadsheets/d/1JghrJ4wLfSWhHVYylNuTU0ijILZCZ7EGHJrhFkxx4jc/edit?usp=sharing)
+
+**2nd Sprint**
+* PO - `Mihai Indreias`
+* SM - `Andreea Ghinescu`
