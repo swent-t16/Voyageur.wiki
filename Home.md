@@ -20,13 +20,11 @@
 * Wireframe drafts [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Untitled?node-id=0-1&t=YDWa9ESpm9XSREbE-1)
 
 **Stand-up Meetings Link**
-*Link to Stand-up meeting sheet: https://docs.google.com/spreadsheets/d/1Z_1zkbmxl5ORhbqyKV48oZZLaYofHcVD0Jq6DxlAu30/edit?usp=sharing
+* Link to Stand-up meeting sheet: https://docs.google.com/spreadsheets/d/1Z_1zkbmxl5ORhbqyKV48oZZLaYofHcVD0Jq6DxlAu30/edit?usp=sharing
 
 **1st Sprint**
 * PO - `Ioana Jianu`
 * SM - `Mircea Gavrizi`
-* Stand-Up 08.10.2024: [link](https://docs.google.com/spreadsheets/d/1-rTr6nv1VBnfg1AKqziB99glfKYahffs00v1NShaxbs/edit?usp=sharing)
-* Stand-Up 10.10.2024: [link](https://docs.google.com/spreadsheets/d/1JghrJ4wLfSWhHVYylNuTU0ijILZCZ7EGHJrhFkxx4jc/edit?usp=sharing)
 
 **2nd Sprint**
 * PO - `Mihai Indreias`
