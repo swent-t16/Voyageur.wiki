@@ -1,21 +1,3 @@
-# 02.10.2024: First meeting - Decisions
-
-**Collaboration**
-* join the discord server
-* weekly online Stand-Up meetings on Monday and Wednesday in the evenings (exact time TBD in that day depending on everyone's schedule) 
-* creation of the WhatsApp group of the team
-* SM and PO will be changed in a circular order in each sprint
-
-**Code review process** - everyone will assign one teammate to review with the following priorities
-1. Assign the person with the most context on that portion of the code
-2. Otherwise, we will respect a circular order, i.e. every time A assigns B, B assigns C ... H assigns A
-3. Complex mergers or potential conflicts will be discussed during dedicated small meetings
-
-**Branch naming conventions** - `feat/feature-name`, `fix/bug-description`, `refactor/refactor-description`
-
-**Other**
-* Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
-
 # Figma
 * Wireframe drafts: [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Untitled?node-id=0-1&t=YDWa9ESpm9XSREbE-1)
 * Mockup: [link](https://www.figma.com/design/TZ4qU0PNmMv3T6EpesSrL9/Voyageur?node-id=79-2&m=dev)
@@ -52,4 +34,23 @@ Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/re
 # APK
 
 The apk for the M1 release can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M1)
+
+# 02.10.2024: First meeting - Decisions
+
+**Collaboration**
+* join the discord server
+* weekly online Stand-Up meetings on Monday and Wednesday in the evenings (exact time TBD in that day depending on everyone's schedule) 
+* creation of the WhatsApp group of the team
+* SM and PO will be changed in a circular order in each sprint
+
+**Code review process** - everyone will assign one teammate to review with the following priorities
+1. Assign the person with the most context on that portion of the code
+2. Otherwise, we will respect a circular order, i.e. every time A assigns B, B assigns C ... H assigns A
+3. Complex mergers or potential conflicts will be discussed during dedicated small meetings
+
+**Branch naming conventions** - `feat/feature-name`, `fix/bug-description`, `refactor/refactor-description`
+
+**Other**
+* Each member should work around 17h per week on the project - use the time budget example in the project's README for an indicative schedule 
+
 
