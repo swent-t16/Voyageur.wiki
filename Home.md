@@ -33,7 +33,7 @@ Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/re
 
 # APK
 
-The apk for the M1 release can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M1)
+The apk for the M1 release can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M1-Release)
 
 # 02.10.2024: First meeting - Decisions
 
