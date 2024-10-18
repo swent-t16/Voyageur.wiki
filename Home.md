@@ -13,7 +13,7 @@
 * Mircea Gavrizi: 
 * Andreea Ghinescu: [link](https://docs.google.com/spreadsheets/d/12cd7pyhXmLesUoI-LBA8eXu3dDoXhTOy/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
 * Mihai Indreias: [link](https://docs.google.com/spreadsheets/d/1BqRZxUeSD_1K4AYQ3g6_8T4pQoZIGFij/edit?gid=1762136904#gid=1762136904)
-* Ioana Jianu: 
+* Ioana Jianu: [link](https://docs.google.com/spreadsheets/d/1KE5qtsojhhbOe-MWNsaGny5QtwLSHM2sk3CvsKUcYfQ/edit?gid=1314718216#gid=1314718216)
 * Eleonora Kazda:
 * Andrei Pana: [link](https://docs.google.com/spreadsheets/d/1rlpm1wF5ValT1jtyoXD3irvR9wqfHt9d/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
 
@@ -34,6 +34,9 @@ Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/re
 # APK and release
 
 The apk and release for the M1 can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M1-Release)
+
+# Informal functionalities doc
+This is a way to keep track of any ideas for functionalities in a readable centralized place: [link](https://docs.google.com/document/d/1vlmdVZyAsqgVJzNPp9dbrPp1BeGaCN23IWkVhl5zbT0/edit?tab=t.0)
 
 # 02.10.2024: First meeting - Decisions
 
