@@ -10,7 +10,7 @@
 
 **Links to Individual Retrospectives**
 * Bogdan Cirje: [link](https://docs.google.com/spreadsheets/d/1xppRXqZJmAWJTVky5uyObIXS-BkCytON/edit?usp=share_link&ouid=111071015726744335984&rtpof=true&sd=true)
-* Mircea Gavrizi: [link]()https://docs.google.com/spreadsheets/d/13lV92cUnR_7w_hPBtY-Q3xe0fONEgIXZltpAQfjfe2c/edit?usp=sharing
+* Mircea Gavrizi: [link](https://docs.google.com/spreadsheets/d/13lV92cUnR_7w_hPBtY-Q3xe0fONEgIXZltpAQfjfe2c/edit?usp=sharing)
 * Andreea Ghinescu: [link](https://docs.google.com/spreadsheets/d/12cd7pyhXmLesUoI-LBA8eXu3dDoXhTOy/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
 * Mihai Indreias: [link](https://docs.google.com/spreadsheets/d/1BqRZxUeSD_1K4AYQ3g6_8T4pQoZIGFij/edit?gid=1762136904#gid=1762136904)
 * Ioana Jianu: [link](https://docs.google.com/spreadsheets/d/1KE5qtsojhhbOe-MWNsaGny5QtwLSHM2sk3CvsKUcYfQ/edit?gid=1314718216#gid=1314718216)
