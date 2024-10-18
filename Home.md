@@ -31,9 +31,9 @@
 
 Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/resources/architecture_diagram.png) folder in our project
 
-# APK
+# APK and release
 
-The apk for the M1 release can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M1-Release)
+The apk and release for the M1 release can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M1-Release)
 
 # 02.10.2024: First meeting - Decisions
 
