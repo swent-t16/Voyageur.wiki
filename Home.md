@@ -9,7 +9,7 @@
 * Link to Team Retrospectives sheet: [link](https://docs.google.com/spreadsheets/d/1t7chCCHs88_c2HT3fEIbrnh-LVP8rRUc6GZB9ZF4_bY/edit?usp=sharing)
 
 **Links to Individual Retrospectives**
-* Bogdan Cirje: [link] (https://docs.google.com/spreadsheets/d/1xppRXqZJmAWJTVky5uyObIXS-BkCytON/edit?usp=share_link&ouid=111071015726744335984&rtpof=true&sd=true)
+* Bogdan Cirje: [link](https://docs.google.com/spreadsheets/d/1xppRXqZJmAWJTVky5uyObIXS-BkCytON/edit?usp=share_link&ouid=111071015726744335984&rtpof=true&sd=true)
 * Mircea Gavrizi: 
 * Andreea Ghinescu: [link](https://docs.google.com/spreadsheets/d/12cd7pyhXmLesUoI-LBA8eXu3dDoXhTOy/edit?usp=sharing&ouid=112475525794555409153&rtpof=true&sd=true)
 * Mihai Indreias: [link](https://docs.google.com/spreadsheets/d/1BqRZxUeSD_1K4AYQ3g6_8T4pQoZIGFij/edit?gid=1762136904#gid=1762136904)
