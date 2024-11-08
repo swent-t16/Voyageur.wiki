@@ -34,6 +34,10 @@
 * PO - `Bogdan Cirje`
 * SM - `Ioana Jianu`
 
+**5th Sprint**
+* PO - `Mircea Gavrizi`
+* SM - `Mihai Indreias`
+
 # Architecture Diagram
 <img width="1214" alt="Screenshot 2024-10-17 at 17 24 53" src="https://github.com/user-attachments/assets/726cbcb8-63ce-48bb-b14f-0cff945f5974">
 
