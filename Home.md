@@ -50,6 +50,12 @@ The apk and release for the M1 can be found [here](https://github.com/swent-t16/
 # Informal functionalities doc
 This is a way to keep track of any ideas for functionalities in a readable centralized place: [link](https://docs.google.com/document/d/1vlmdVZyAsqgVJzNPp9dbrPp1BeGaCN23IWkVhl5zbT0/edit?tab=t.0)
 
+# 10.11.2024: Meeting - Limited Access to Gallery
+
+This meeting took place in order to establish the behaviour of our app when the user grants limited access only to the gallery (this is both available for the AddTripScreen and EditProfileScreen). Due to the fact that the Android Default Picker for limited access does not function properly (choosing photos and pressing Allow doesn't do anything), our app opens the full gallery for the 'Limited Access' Permission as well. 
+
+We have researched the issue and found no other available solution for this. 
+
 # 02.10.2024: First meeting - Decisions
 
 **Collaboration**
