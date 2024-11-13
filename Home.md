@@ -52,9 +52,8 @@ This is a way to keep track of any ideas for functionalities in a readable centr
 
 # 10.11.2024: Meeting - Limited Access to Gallery
 
-This meeting took place in order to establish the behaviour of our app when the user grants limited access only to the gallery (this is both available for the AddTripScreen and EditProfileScreen). Due to the fact that the Android Default Picker for limited access does not function properly (choosing photos and pressing Allow doesn't do anything), our app opens the full gallery for the 'Limited Access' Permission as well. 
-
-We have researched the issue and found no other available solution for this. 
+This meeting took place in order to establish the behaviour of our app when the user grants limited access only to the gallery (this is both available for the AddTripScreen and EditProfileScreen). The Android Default picker (when the user chooses Limited Access) allows the user to select only some photos, but when pressing "Allow", the gallery photo picker is still opened (it displays the full gallery, even though our app doesn't have access to it), since we are using the android default photo picker.
+ 
 
 # 02.10.2024: First meeting - Decisions
 
