@@ -39,8 +39,7 @@
 * SM - `Mihai Indreias`
 
 # Architecture Diagram
-<img width="1214" alt="Screenshot 2024-10-17 at 17 24 53" src="https://github.com/user-attachments/assets/726cbcb8-63ce-48bb-b14f-0cff945f5974">
-
+<img width="1205" alt="architecture_diagram" src="https://github.com/user-attachments/assets/b210b46d-c77c-4829-b36a-257345ec6227">
 Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/resources/architecture_diagram.png) folder in our project
 
 # APK and release
