@@ -47,6 +47,8 @@ Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/re
 
 The apk and release for the M1 can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M1-Release)
 
+The apk and release for the M2 can be found [here](https://github.com/swent-t16/Voyageur/releases/tag/M2-RELEASE)
+
 # Informal functionalities doc
 This is a way to keep track of any ideas for functionalities in a readable centralized place: [link](https://docs.google.com/document/d/1vlmdVZyAsqgVJzNPp9dbrPp1BeGaCN23IWkVhl5zbT0/edit?tab=t.0)
 
