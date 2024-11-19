@@ -38,6 +38,26 @@
 * PO - `Mircea Gavrizi`
 * SM - `Mihai Indreias`
 
+**6th Sprint**
+* PO - `Andreea Ghinescu`
+* SM - `Andrei Pana`
+
+**7th Sprint**
+* PO - `Eleonora Kazda`
+* SM - `Bogdan Cirje`
+
+**8th Sprint**
+* PO - `Ioana Jianu`
+* SM - `Mircea Gavrizi`
+
+**9th Sprint**
+* PO - `Mihai Indreias`
+* SM - `Andreea Ghinescu`
+
+**10th Sprint**
+* PO - `Andrei Pana`
+* SM - `Eleonora Kazda`
+
 # Architecture Diagram
 <img width="1205" alt="architecture_diagram" src="https://github.com/user-attachments/assets/b210b46d-c77c-4829-b36a-257345ec6227">
 
