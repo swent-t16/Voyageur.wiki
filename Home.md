@@ -59,7 +59,8 @@
 * SM - `Eleonora Kazda`
 
 # Architecture Diagram
-<img width="1205" alt="architecture_diagram" src="https://github.com/user-attachments/assets/b210b46d-c77c-4829-b36a-257345ec6227">
+<img width="1228" alt="architecture_diagram" src="https://github.com/user-attachments/assets/e5683a32-8673-4282-bebb-91d9a16e1784" />
+
 
 Also found in the [resources](https://github.com/swent-t16/Voyageur/blob/main/resources/architecture_diagram.png) folder in our project
 
